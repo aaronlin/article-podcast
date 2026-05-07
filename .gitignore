@@ -1,0 +1,9 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+*.mp3
+config/settings.local.yaml

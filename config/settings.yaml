@@ -1,0 +1,8 @@
+openai:
+  model: gpt-4.1-mini
+
+translation:
+  target_language: zh-TW
+
+podcast:
+  tts_voice: zh-TW-HsiaoChenNeural
